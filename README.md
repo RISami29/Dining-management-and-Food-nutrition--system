@@ -1,0 +1,1 @@
+A modular C application prioritizing proper nutrition distribution and student health monitoring across university halls over basic dining billing. Features BMI profiling, a macronutrient/calorie food database, hall-wise daily quantity and cost estimation, dynamic memory allocation, and binary file persistence.
